@@ -134,14 +134,11 @@ complaint_df = pd.read_csv("data/user_complaint.csv")
 
 ```
 ai-coding/
-├── data/                          # 数据文件目录
-│   ├── user_registration.csv      # 用户账号注册表
-│   ├── user_transaction.csv       # 用户交易表
-│   ├── user_behavior_log.csv      # 用户前端行为日志表
-│   └── user_complaint.csv         # 用户举报投诉表
-├── generate_data.py               # 数据生成脚本
-├── requirements.txt               # 依赖清单
-└── README.md                      # 项目说明文档
+├── user_registration.csv      # 用户账号注册表
+├── user_transaction.csv       # 用户交易表
+├── user_behavior_log.csv      # 用户前端行为日志表
+└── user_complaint.csv         # 用户举报投诉表
+└── README.md                  # 项目说明文档
 ```
 
 ---
